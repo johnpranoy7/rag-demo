@@ -1,0 +1,3 @@
+2026-01-15 21:24:24.727759-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "EMBEDDING_JSON CHARACTER VARYING(8000)": "'[1.2402420043945312, 7.2277984619140625, -1.4002270698547363, -6.73828649520874... (81870)"; SQL statement:
+insert into knowledge (embedding_json,source,text,id) values (?,?,?,?) [22001-240]
